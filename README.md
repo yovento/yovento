@@ -20,13 +20,17 @@ Most of the public repositories here are old, and my current work lives in priva
 
 ## Recent writing
 
-| Post | About |
+<!-- POSTS:START -->
+| Post | Published |
 | --- | --- |
-| [Interviewing in the AI Era](https://www.yovento.dev/blog/interviewing-developers-who-dont-write-code/) | Evaluating developers who don't write code anymore |
-| [AI Reviews AI](https://www.yovento.dev/blog/ai-reviews-ai-code-review/) | Code review when code is generated faster than ever |
-| [Your GitHub Is Not Your Portfolio](https://www.yovento.dev/blog/your-github-is-not-your-portfolio/) | Why I don't judge engineers by their green squares |
-| [Modernizing Without Rewriting](https://www.yovento.dev/blog/modernizing-legacy-app-bff/) | A legacy app and the BFF approach |
-| [One Ticket, One Environment](https://www.yovento.dev/blog/feature-environments-kubernetes-gitops/) | Feature environments with Kubernetes and GitOps |
+| [Your GitHub Is Not Your Portfolio](https://www.yovento.dev/blog/your-github-is-not-your-portfolio/) | Dec 21, 2026 |
+| [Interviewing in the AI Era](https://www.yovento.dev/blog/interviewing-developers-who-dont-write-code/) | Oct 21, 2026 |
+| [AI Reviews AI](https://www.yovento.dev/blog/ai-reviews-ai-code-review/) | Aug 18, 2026 |
+| [My AI Development Workflow](https://www.yovento.dev/blog/ai-assisted-development-workflow/) | Jun 21, 2026 |
+| [Vibe Coding vs. AI-Assisted Engineering](https://www.yovento.dev/blog/vibe-coding-vs-ai-assisted-engineering/) | May 5, 2026 |
+
+[Read all posts](https://www.yovento.dev/blog/)
+<!-- POSTS:END -->
 
 ## Tech
 
