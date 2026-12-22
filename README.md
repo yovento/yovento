@@ -10,13 +10,15 @@
 
 I'm a Principal Software Engineer based in Oakville, Ontario. I've spent 15+ years building enterprise applications with **.NET, React and SQL Server**, mostly in healthcare and asset management, working closely with architects and product teams to turn business needs into software that ships.
 
+I use AI coding agents every day, and I treat directing them as a core engineering skill: defining the problem, giving the right context, setting guardrails, and verifying every result. I write about the process I follow and why structure beats "vibe coding".
+
 Most of the public repositories here are old, and my current work lives in private codebases. For a better picture of how I think and work, read what I write.
 
 ## Focus
 
-| Modernization | Delivery | AI-assisted engineering | Mentoring |
+| AI-assisted engineering | Modernization | Delivery | Mentoring |
 | --- | --- | --- | --- |
-| Evolving legacy applications without rewriting them, using a BFF architecture on Azure | CI/CD pipelines and infrastructure as code | What good engineering looks like when agents write the code | Helping developers grow and sharing what I learn |
+| Working with AI agents through a structured process: design first, context, guardrails, review | Evolving legacy applications without rewriting them, using a BFF architecture on Azure | CI/CD pipelines and infrastructure as code | Helping developers grow and sharing what I learn |
 
 ## Recent writing
 
